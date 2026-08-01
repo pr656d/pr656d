@@ -4,103 +4,342 @@
   "graph": {},
   "nodes": [
     {
-      "label": "README.md",
-      "file_type": "document",
+      "type": "Concept",
+      "label": "Prem Patel (pr656d)",
       "source_file": "README.md",
-      "source_location": "L1",
-      "_origin": "ast",
+      "summary": "Lead Software Engineer, Android specialist, DevOps and AI orchestrator.",
+      "file_type": "concept",
+      "id": "Prem Patel",
       "community": 0,
-      "norm_label": "readme.md",
-      "id": "readme",
-      "community_name": "Personal Profile README"
+      "norm_label": "prem patel (pr656d)"
     },
     {
-      "label": "👋 Hi, I'm Prem Patel (`pr656d`)",
-      "file_type": "document",
+      "type": "Concept",
+      "label": "Simform",
       "source_file": "README.md",
-      "source_location": "L1",
-      "_origin": "ast",
+      "summary": "Technology services company where Prem Patel works as Lead Android Engineer.",
+      "file_type": "concept",
+      "id": "Simform",
       "community": 0,
-      "norm_label": "👋 hi, i'm prem patel (`pr656d`)",
-      "id": "readme_hi_i_m_prem_patel_pr656d",
-      "community_name": "Personal Profile README"
+      "norm_label": "simform"
     },
     {
-      "label": "📖 About Me",
-      "file_type": "document",
+      "type": "Concept",
+      "label": "premp.in Notebook Site",
       "source_file": "README.md",
-      "source_location": "L9",
-      "_origin": "ast",
+      "summary": "Personal dot-grid notebook site.",
+      "file_type": "concept",
+      "id": "premp.in",
       "community": 0,
-      "norm_label": "📖 about me",
-      "id": "readme_about_me",
-      "community_name": "Personal Profile README"
+      "norm_label": "premp.in notebook site"
     },
     {
-      "label": "🧰 Tech Stack & Tools",
-      "file_type": "document",
+      "type": "Concept",
+      "label": "AI Agentic Orchestration",
       "source_file": "README.md",
-      "source_location": "L20",
-      "_origin": "ast",
+      "summary": "Custom agentic control plane using tmux, git worktrees, multi-model routing.",
+      "file_type": "concept",
+      "id": "AI Agentic Orchestration",
       "community": 0,
-      "norm_label": "🧰 tech stack & tools",
-      "id": "readme_tech_stack_tools",
-      "community_name": "Personal Profile README"
+      "norm_label": "ai agentic orchestration"
     },
     {
-      "label": "📫 Let's Connect",
-      "file_type": "document",
+      "type": "Concept",
+      "label": "Disposable Hardware Philosophy",
       "source_file": "README.md",
-      "source_location": "L33",
-      "_origin": "ast",
+      "summary": "Ephemeral hardware setup allowing rapid rebuilds within minutes.",
+      "file_type": "concept",
+      "id": "Disposable Hardware",
       "community": 0,
-      "norm_label": "📫 let's connect",
-      "id": "readme_let_s_connect",
-      "community_name": "Personal Profile README"
+      "norm_label": "disposable hardware philosophy"
+    },
+    {
+      "type": "Concept",
+      "label": "Nyomi Patel",
+      "source_file": "README.md",
+      "summary": "Daughter of Prem Patel.",
+      "file_type": "concept",
+      "id": "Nyomi Patel",
+      "community": 0,
+      "norm_label": "nyomi patel"
+    },
+    {
+      "type": "Concept",
+      "label": "Royal Enfield Continental GT 650",
+      "source_file": "README.md",
+      "summary": "Motorcycle owned and ridden by Prem Patel.",
+      "file_type": "concept",
+      "id": "Royal Enfield Continental GT 650",
+      "community": 0,
+      "norm_label": "royal enfield continental gt 650"
+    },
+    {
+      "type": "Concept",
+      "label": "Mobile Development Stack",
+      "source_file": "README.md",
+      "summary": "Kotlin, Java, Jetpack Compose, KMP, Android, iOS, Gradle.",
+      "file_type": "concept",
+      "id": "Mobile Tech Stack",
+      "community": 0,
+      "norm_label": "mobile development stack"
+    },
+    {
+      "type": "Concept",
+      "label": "DevOps & Infrastructure Stack",
+      "source_file": "README.md",
+      "summary": "macOS, Docker, Cloudflare, PostgreSQL, Tailscale, Hetzner, Netlify, GCP, Terraform.",
+      "file_type": "concept",
+      "id": "DevOps Infrastructure Stack",
+      "community": 0,
+      "norm_label": "devops & infrastructure stack"
+    },
+    {
+      "type": "Concept",
+      "label": "Workspace & Design Tools",
+      "source_file": "README.md",
+      "summary": "Neovim, tmux, zsh, Git, Figma.",
+      "file_type": "concept",
+      "id": "Workspace Design Stack",
+      "community": 0,
+      "norm_label": "workspace & design tools"
+    },
+    {
+      "type": "Concept",
+      "label": "AI & Agentic Systems Stack",
+      "source_file": "README.md",
+      "summary": "Claude Code, Antigravity, OpenAI, OpenCode, Lovable, MCP.",
+      "file_type": "concept",
+      "id": "AI Agentic Systems Stack",
+      "community": 1,
+      "norm_label": "ai & agentic systems stack"
+    },
+    {
+      "type": "Concept",
+      "label": "Automation & APIs Stack",
+      "source_file": "README.md",
+      "summary": "n8n, Linear, Python, Postman, Swagger.",
+      "file_type": "concept",
+      "id": "Automation APIs Stack",
+      "community": 0,
+      "norm_label": "automation & apis stack"
+    },
+    {
+      "type": "Concept",
+      "label": "Antigravity Logo Image",
+      "source_file": "assets/antigravity.png",
+      "summary": "PNG asset for Antigravity logo.",
+      "file_type": "concept",
+      "id": "assets/antigravity.png",
+      "community": 1,
+      "norm_label": "antigravity logo image"
+    },
+    {
+      "type": "Concept",
+      "label": "Antigravity Badge SVG",
+      "source_file": "assets/badge_antigravity.svg",
+      "summary": "SVG badge asset for Antigravity.",
+      "file_type": "concept",
+      "id": "assets/badge_antigravity.svg",
+      "community": 1,
+      "norm_label": "antigravity badge svg"
+    },
+    {
+      "type": "Concept",
+      "label": "Lovable Badge SVG",
+      "source_file": "assets/badge_lovable.svg",
+      "summary": "SVG badge asset for Lovable.",
+      "file_type": "concept",
+      "id": "assets/badge_lovable.svg",
+      "community": 1,
+      "norm_label": "lovable badge svg"
+    },
+    {
+      "type": "Concept",
+      "label": "OpenAI Badge SVG",
+      "source_file": "assets/badge_openai.svg",
+      "summary": "SVG badge asset for OpenAI.",
+      "file_type": "concept",
+      "id": "assets/badge_openai.svg",
+      "community": 1,
+      "norm_label": "openai badge svg"
+    },
+    {
+      "type": "Concept",
+      "label": "Lovable Logo SVG",
+      "source_file": "assets/lovable.svg",
+      "summary": "SVG logo asset for Lovable.",
+      "file_type": "concept",
+      "id": "assets/lovable.svg",
+      "community": 1,
+      "norm_label": "lovable logo svg"
+    },
+    {
+      "type": "Concept",
+      "label": "OpenAI Logo SVG",
+      "source_file": "assets/openai.svg",
+      "summary": "SVG logo asset for OpenAI.",
+      "file_type": "concept",
+      "id": "assets/openai.svg",
+      "community": 1,
+      "norm_label": "openai logo svg"
+    },
+    {
+      "type": "Concept",
+      "label": "OpenCode Wordmark SVG",
+      "source_file": "assets/opencode_wordmark.svg",
+      "summary": "SVG wordmark asset for OpenCode.",
+      "file_type": "concept",
+      "id": "assets/opencode_wordmark.svg",
+      "community": 1,
+      "norm_label": "opencode wordmark svg"
     }
   ],
   "links": [
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
+      "relation": "BUILDS",
+      "confidence": 0.95,
       "source_file": "README.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme",
-      "target": "readme_hi_i_m_prem_patel_pr656d"
+      "source": "Prem Patel",
+      "target": "AI Agentic Orchestration",
+      "confidence_score": 1.0
     },
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
+      "relation": "USES",
+      "confidence": 0.95,
       "source_file": "README.md",
-      "source_location": "L9",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme_hi_i_m_prem_patel_pr656d",
-      "target": "readme_about_me"
+      "source": "Prem Patel",
+      "target": "AI Agentic Systems Stack",
+      "confidence_score": 1.0
     },
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
+      "relation": "USES",
+      "confidence": 0.95,
       "source_file": "README.md",
-      "source_location": "L33",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme_hi_i_m_prem_patel_pr656d",
-      "target": "readme_let_s_connect"
+      "source": "Prem Patel",
+      "target": "Automation APIs Stack",
+      "confidence_score": 1.0
     },
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
+      "relation": "USES",
+      "confidence": 0.95,
       "source_file": "README.md",
-      "source_location": "L20",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme_hi_i_m_prem_patel_pr656d",
-      "target": "readme_tech_stack_tools"
+      "source": "Prem Patel",
+      "target": "DevOps Infrastructure Stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "PRACTICES",
+      "confidence": 0.9,
+      "source_file": "README.md",
+      "source": "Prem Patel",
+      "target": "Disposable Hardware",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "USES",
+      "confidence": 0.95,
+      "source_file": "README.md",
+      "source": "Prem Patel",
+      "target": "Mobile Tech Stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "PARENT_OF",
+      "confidence": 1.0,
+      "source_file": "README.md",
+      "source": "Prem Patel",
+      "target": "Nyomi Patel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "RIDES",
+      "confidence": 0.9,
+      "source_file": "README.md",
+      "source": "Prem Patel",
+      "target": "Royal Enfield Continental GT 650",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "WORKS_AT",
+      "confidence": 0.95,
+      "source_file": "README.md",
+      "source": "Prem Patel",
+      "target": "Simform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "USES",
+      "confidence": 0.95,
+      "source_file": "README.md",
+      "source": "Prem Patel",
+      "target": "Workspace Design Stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "MAINTAINS",
+      "confidence": 0.95,
+      "source_file": "README.md",
+      "source": "Prem Patel",
+      "target": "premp.in",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "INCLUDES_ASSET",
+      "confidence": 0.9,
+      "source_file": "README.md",
+      "source": "AI Agentic Systems Stack",
+      "target": "assets/antigravity.png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "INCLUDES_ASSET",
+      "confidence": 0.9,
+      "source_file": "README.md",
+      "source": "AI Agentic Systems Stack",
+      "target": "assets/badge_antigravity.svg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "INCLUDES_ASSET",
+      "confidence": 0.9,
+      "source_file": "README.md",
+      "source": "AI Agentic Systems Stack",
+      "target": "assets/badge_lovable.svg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "INCLUDES_ASSET",
+      "confidence": 0.9,
+      "source_file": "README.md",
+      "source": "AI Agentic Systems Stack",
+      "target": "assets/badge_openai.svg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "INCLUDES_ASSET",
+      "confidence": 0.9,
+      "source_file": "README.md",
+      "source": "AI Agentic Systems Stack",
+      "target": "assets/lovable.svg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "INCLUDES_ASSET",
+      "confidence": 0.9,
+      "source_file": "README.md",
+      "source": "AI Agentic Systems Stack",
+      "target": "assets/openai.svg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "INCLUDES_ASSET",
+      "confidence": 0.9,
+      "source_file": "README.md",
+      "source": "AI Agentic Systems Stack",
+      "target": "assets/opencode_wordmark.svg",
+      "confidence_score": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "2ddf73f5288723152d44d827076b9540c4c52bb6"
+  "built_at_commit": "ef2e5e602ec957c3a2743a3ecea51d2b779b3572"
 }
