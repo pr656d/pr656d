@@ -1,106 +1,425 @@
 {
   "directed": false,
   "multigraph": false,
-  "graph": {},
+  "graph": {
+    "hyperedges": [
+      {
+        "nodes": [
+          "prem-patel",
+          "android-development",
+          "devops-infrastructure",
+          "workspace-tools",
+          "ai-agentic-systems",
+          "automation-apis"
+        ],
+        "relation": "tech_stack",
+        "confidence": 0.9,
+        "context": "Complete tech stack of Prem Patel"
+      },
+      {
+        "nodes": [
+          "antigravity",
+          "lovable",
+          "openai",
+          "opencode"
+        ],
+        "relation": "ai_tools",
+        "confidence": 0.9,
+        "context": "AI Agentic Systems tools in stack"
+      }
+    ]
+  },
   "nodes": [
     {
-      "label": "README.md",
-      "file_type": "document",
+      "label": "Prem Patel",
+      "type": "Person",
+      "properties": {
+        "role": "Lead Android Engineer",
+        "handle": "pr656d",
+        "company": "Simform"
+      },
       "source_file": "README.md",
-      "source_location": "L1",
-      "_origin": "ast",
+      "confidence": 0.95,
+      "file_type": "concept",
+      "id": "prem-patel",
       "community": 0,
-      "norm_label": "readme.md",
-      "id": "readme",
-      "community_name": "Personal Profile README"
+      "norm_label": "prem patel"
     },
     {
-      "label": "👋 Hi, I'm Prem Patel (`pr656d`)",
-      "file_type": "document",
+      "label": "premp.in",
+      "type": "Website",
+      "properties": {
+        "url": "https://premp.in",
+        "description": "Personal dot-grid notebook site"
+      },
       "source_file": "README.md",
-      "source_location": "L1",
-      "_origin": "ast",
+      "confidence": 0.9,
+      "file_type": "concept",
+      "id": "premp-in",
       "community": 0,
-      "norm_label": "👋 hi, i'm prem patel (`pr656d`)",
-      "id": "readme_hi_i_m_prem_patel_pr656d",
-      "community_name": "Personal Profile README"
+      "norm_label": "premp.in"
     },
     {
-      "label": "📖 About Me",
-      "file_type": "document",
+      "label": "Nyomi Patel",
+      "type": "Person",
+      "properties": {
+        "relationship": "daughter",
+        "site": "nyomipatel.com"
+      },
       "source_file": "README.md",
-      "source_location": "L9",
-      "_origin": "ast",
+      "confidence": 0.9,
+      "file_type": "concept",
+      "id": "nyomi-patel",
       "community": 0,
-      "norm_label": "📖 about me",
-      "id": "readme_about_me",
-      "community_name": "Personal Profile README"
+      "norm_label": "nyomi patel"
     },
     {
-      "label": "🧰 Tech Stack & Tools",
-      "file_type": "document",
+      "label": "Android Development",
+      "type": "Technology",
+      "properties": {
+        "stack": [
+          "Kotlin",
+          "Java",
+          "Jetpack Compose",
+          "Kotlin Multiplatform",
+          "Gradle"
+        ]
+      },
       "source_file": "README.md",
-      "source_location": "L20",
-      "_origin": "ast",
+      "confidence": 0.9,
+      "file_type": "concept",
+      "id": "android-development",
       "community": 0,
-      "norm_label": "🧰 tech stack & tools",
-      "id": "readme_tech_stack_tools",
-      "community_name": "Personal Profile README"
+      "norm_label": "android development"
     },
     {
-      "label": "📫 Let's Connect",
-      "file_type": "document",
+      "label": "iOS Development",
+      "type": "Technology",
+      "properties": {},
       "source_file": "README.md",
-      "source_location": "L33",
-      "_origin": "ast",
+      "confidence": 0.7,
+      "file_type": "concept",
+      "id": "ios-development",
       "community": 0,
-      "norm_label": "📫 let's connect",
-      "id": "readme_let_s_connect",
-      "community_name": "Personal Profile README"
+      "norm_label": "ios development"
+    },
+    {
+      "label": "DevOps & Infrastructure",
+      "type": "Technology",
+      "properties": {
+        "stack": [
+          "macOS",
+          "Docker",
+          "Cloudflare",
+          "PostgreSQL",
+          "Tailscale",
+          "Hetzner",
+          "Netlify",
+          "Google Cloud",
+          "Terraform"
+        ]
+      },
+      "source_file": "README.md",
+      "confidence": 0.9,
+      "file_type": "concept",
+      "id": "devops-infrastructure",
+      "community": 0,
+      "norm_label": "devops & infrastructure"
+    },
+    {
+      "label": "Workspace & Design Tools",
+      "type": "Technology",
+      "properties": {
+        "stack": [
+          "Neovim",
+          "tmux",
+          "zsh",
+          "Git",
+          "Figma"
+        ]
+      },
+      "source_file": "README.md",
+      "confidence": 0.9,
+      "file_type": "concept",
+      "id": "workspace-tools",
+      "community": 0,
+      "norm_label": "workspace & design tools"
+    },
+    {
+      "label": "AI & Agentic Systems",
+      "type": "Technology",
+      "properties": {
+        "stack": [
+          "Claude Code",
+          "Antigravity",
+          "OpenAI",
+          "OpenCode",
+          "Lovable",
+          "MCP"
+        ]
+      },
+      "source_file": "README.md",
+      "confidence": 0.9,
+      "file_type": "concept",
+      "id": "ai-agentic-systems",
+      "community": 1,
+      "norm_label": "ai & agentic systems"
+    },
+    {
+      "label": "Automation & APIs",
+      "type": "Technology",
+      "properties": {
+        "stack": [
+          "n8n",
+          "Linear",
+          "Python",
+          "Postman",
+          "Swagger"
+        ]
+      },
+      "source_file": "README.md",
+      "confidence": 0.9,
+      "file_type": "concept",
+      "id": "automation-apis",
+      "community": 0,
+      "norm_label": "automation & apis"
+    },
+    {
+      "label": "Antigravity",
+      "type": "Tool",
+      "properties": {
+        "badge_file": "assets/badge_antigravity.svg",
+        "category": "AI Agentic Systems"
+      },
+      "source_file": "assets/badge_antigravity.svg",
+      "confidence": 0.95,
+      "file_type": "concept",
+      "id": "antigravity",
+      "community": 1,
+      "norm_label": "antigravity"
+    },
+    {
+      "label": "Lovable",
+      "type": "Tool",
+      "properties": {
+        "badge_file": "assets/badge_lovable.svg",
+        "category": "AI Agentic Systems"
+      },
+      "source_file": "assets/badge_lovable.svg",
+      "confidence": 0.95,
+      "file_type": "concept",
+      "id": "lovable",
+      "community": 1,
+      "norm_label": "lovable"
+    },
+    {
+      "label": "OpenAI",
+      "type": "Tool",
+      "properties": {
+        "badge_file": "assets/badge_openai.svg",
+        "category": "AI Agentic Systems"
+      },
+      "source_file": "assets/badge_openai.svg",
+      "confidence": 0.95,
+      "file_type": "concept",
+      "id": "openai",
+      "community": 1,
+      "norm_label": "openai"
+    },
+    {
+      "label": "OpenCode",
+      "type": "Tool",
+      "properties": {
+        "badge_file": "assets/opencode_wordmark.svg",
+        "category": "AI Agentic Systems"
+      },
+      "source_file": "assets/opencode_wordmark.svg",
+      "confidence": 0.95,
+      "file_type": "concept",
+      "id": "opencode",
+      "community": 1,
+      "norm_label": "opencode"
+    },
+    {
+      "label": "Royal Enfield Continental GT 650",
+      "type": "Vehicle",
+      "properties": {
+        "activity": "riding/wrenching"
+      },
+      "source_file": "README.md",
+      "confidence": 0.8,
+      "file_type": "concept",
+      "id": "royal-enfield",
+      "community": 0,
+      "norm_label": "royal enfield continental gt 650"
+    },
+    {
+      "label": "Simform",
+      "type": "Organization",
+      "properties": {
+        "role": "employer"
+      },
+      "source_file": "README.md",
+      "confidence": 0.9,
+      "file_type": "concept",
+      "id": "simform",
+      "community": 0,
+      "norm_label": "simform"
     }
   ],
   "links": [
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
+      "relation": "builds",
+      "confidence": 0.9,
+      "context": "Builds custom agentic control planes",
       "source_file": "README.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme",
-      "target": "readme_hi_i_m_prem_patel_pr656d"
+      "source": "prem-patel",
+      "target": "ai-agentic-systems",
+      "confidence_score": 1.0
     },
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
+      "relation": "specializes_in",
+      "confidence": 0.9,
+      "context": "Native Android development expertise",
       "source_file": "README.md",
-      "source_location": "L9",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme_hi_i_m_prem_patel_pr656d",
-      "target": "readme_about_me"
+      "source": "prem-patel",
+      "target": "android-development",
+      "confidence_score": 1.0
     },
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
+      "relation": "uses",
+      "confidence": 0.9,
+      "context": "Automation & APIs stack",
       "source_file": "README.md",
-      "source_location": "L33",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme_hi_i_m_prem_patel_pr656d",
-      "target": "readme_let_s_connect"
+      "source": "prem-patel",
+      "target": "automation-apis",
+      "confidence_score": 1.0
     },
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
+      "relation": "uses",
+      "confidence": 0.9,
+      "context": "DevOps & Infrastructure stack",
       "source_file": "README.md",
-      "source_location": "L20",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme_hi_i_m_prem_patel_pr656d",
-      "target": "readme_tech_stack_tools"
+      "source": "prem-patel",
+      "target": "devops-infrastructure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "knows",
+      "confidence": 0.7,
+      "context": "iOS in tech stack",
+      "source_file": "README.md",
+      "source": "prem-patel",
+      "target": "ios-development",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "parent_of",
+      "confidence": 0.9,
+      "context": "Dad to Nyomi Patel",
+      "source_file": "README.md",
+      "source": "prem-patel",
+      "target": "nyomi-patel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "owns",
+      "confidence": 0.9,
+      "context": "Personal dot-grid notebook site",
+      "source_file": "README.md",
+      "source": "prem-patel",
+      "target": "premp-in",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rides",
+      "confidence": 0.8,
+      "context": "Rides Royal Enfield Continental GT 650",
+      "source_file": "README.md",
+      "source": "prem-patel",
+      "target": "royal-enfield",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "works_at",
+      "confidence": 0.9,
+      "context": "Lead Android Engineer @ Simform",
+      "source_file": "README.md",
+      "source": "prem-patel",
+      "target": "simform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": 0.9,
+      "context": "Workspace & Design tools",
+      "source_file": "README.md",
+      "source": "prem-patel",
+      "target": "workspace-tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "includes",
+      "confidence": 0.9,
+      "context": "Part of AI Agentic Systems stack",
+      "source_file": "README.md",
+      "source": "ai-agentic-systems",
+      "target": "antigravity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "includes",
+      "confidence": 0.9,
+      "context": "Part of AI Agentic Systems stack",
+      "source_file": "README.md",
+      "source": "ai-agentic-systems",
+      "target": "lovable",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "includes",
+      "confidence": 0.9,
+      "context": "Part of AI Agentic Systems stack",
+      "source_file": "README.md",
+      "source": "ai-agentic-systems",
+      "target": "openai",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "includes",
+      "confidence": 0.9,
+      "context": "Part of AI Agentic Systems stack",
+      "source_file": "README.md",
+      "source": "ai-agentic-systems",
+      "target": "opencode",
+      "confidence_score": 1.0
     }
   ],
-  "hyperedges": [],
-  "built_at_commit": "2ddf73f5288723152d44d827076b9540c4c52bb6"
+  "hyperedges": [
+    {
+      "nodes": [
+        "prem-patel",
+        "android-development",
+        "devops-infrastructure",
+        "workspace-tools",
+        "ai-agentic-systems",
+        "automation-apis"
+      ],
+      "relation": "tech_stack",
+      "confidence": 0.9,
+      "context": "Complete tech stack of Prem Patel"
+    },
+    {
+      "nodes": [
+        "antigravity",
+        "lovable",
+        "openai",
+        "opencode"
+      ],
+      "relation": "ai_tools",
+      "confidence": 0.9,
+      "context": "AI Agentic Systems tools in stack"
+    }
+  ],
+  "built_at_commit": "ef2e5e602ec957c3a2743a3ecea51d2b779b3572"
 }
